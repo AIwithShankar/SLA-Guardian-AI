@@ -43,3 +43,29 @@
     text-decoration: none;
   }
 }
+
+.page-header-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.success-banner{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 16px;border:1px solid #cfe7d7;background:#f0f8f2;color:#28633f;border-radius:9px;font-size:12px;margin-bottom:22px}
+.success-banner button{border:none;background:transparent;color:inherit;text-decoration:underline}
+.ticket-modal-backdrop{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(25,36,49,.42)}
+.ticket-modal{width:min(480px,100%);max-height:calc(100vh - 36px);overflow-y:auto;padding:27px;background:#fff;border:1px solid #e3e7ec;border-radius:15px;box-shadow:0 18px 55px rgba(27,39,53,.2)}
+.ticket-modal-header{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+.ticket-modal-header .eyebrow{margin:0 0 8px}
+.ticket-modal-header h2{margin:0;color:#242f3c;font-size:22px;letter-spacing:-.035em}
+.ticket-modal-close{width:34px;height:34px;flex-shrink:0;border:1px solid #dce1e8;border-radius:8px;background:#fff;color:#5e6977;font-size:21px;line-height:1}
+.ticket-modal-close:hover:not(:disabled){background:#f5f7fa}
+.ticket-modal-description{margin:9px 0 24px;font-size:13px;line-height:1.55}
+.ticket-form{display:flex;flex-direction:column;gap:18px}
+.ticket-form-field{display:flex;flex-direction:column;gap:8px}
+.ticket-form-field label{font-size:13px;font-weight:650;color:#354254}
+.ticket-form-field label span{font-weight:450;color:#8a94a1}
+.ticket-form-field input,.ticket-form-field select{width:100%;height:42px;border:1px solid #d7dee6;border-radius:8px;background:#fff;padding:0 12px;color:#344054;font-size:13px}
+.ticket-form-field input::placeholder{color:#a3aab4}
+.ticket-field-hint{margin-top:-3px;color:#8792a0;font-size:11px}
+.ticket-form-error{margin:0}
+.ticket-modal-actions{display:flex;justify-content:flex-end;gap:9px;padding-top:4px}
+@media(max-width:520px){.page-header-actions{width:100%;flex-wrap:wrap}.page-header-actions .button{flex:1}.ticket-modal{padding:22px 19px}.ticket-modal-backdrop{padding:12px}}
+.prediction-state{display:flex;align-items:center;justify-content:center;gap:14px;min-height:220px;padding:35px 20px;color:#687585}
+.prediction-state h3{margin:0 0 7px;color:#354254;font-size:15px}
+.prediction-state p{margin:0;font-size:13px;line-height:1.6}
+.prediction-unavailable .button{margin-top:8px}
